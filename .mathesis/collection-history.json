@@ -20,7 +20,10 @@
     "versions/v2/publication/paper.json": "1aa7edff19d54bc7a3f0457aaa9101bae90be643f78c5ebde77ec567246faf05",
     "versions/v2/publication/paper.pdf": "9e2b06434d01fef18dfb7929c4cda7d4a53dd4d09e78b2bdcf3a4f13cbef86cd",
     "versions/v2/publication/source.archive": "db9ef08096ef5ad46737453548c5e0375fdc76b6ac445569d3e6dab2f344d6ce",
-    "versions/v2/source.archive": "db9ef08096ef5ad46737453548c5e0375fdc76b6ac445569d3e6dab2f344d6ce"
+    "versions/v2/source.archive": "db9ef08096ef5ad46737453548c5e0375fdc76b6ac445569d3e6dab2f344d6ce",
+    "versions/v6/publication/paper.json": "e7f9bdfbc04da4f6b3b3f3b8398d6ebcd6df1b085d53718fba29bf599f55b9a3",
+    "versions/v6/publication/paper.pdf": "db104dae8b8f87f5dd91faf1169a188fe05733b0f53e6307351b66ac17256017",
+    "versions/v6/publication/source.archive": "f14a6f8fa5eb647cf21685296d5b35866b279938444416d02f3621ad7db1648b"
   },
   "source_commit": "5af3ed1728b881ba5ac2a2c67bee2b83dc6a793c",
   "work": "hardin-barker-a209723-edge-differences"

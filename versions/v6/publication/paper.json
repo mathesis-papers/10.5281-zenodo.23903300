@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 102611,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "db104dae8b8f87f5dd91faf1169a188fe05733b0f53e6307351b66ac17256017",
+      "sha256": "db104dae8b8f87f5dd91faf1169a188fe05733b0f53e6307351b66ac17256017"
+    },
+    "source": {
+      "bytes": 41094,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "f14a6f8fa5eb647cf21685296d5b35866b279938444416d02f3621ad7db1648b",
+      "sha256": "f14a6f8fa5eb647cf21685296d5b35866b279938444416d02f3621ad7db1648b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For OEIS A209721 and A070875, COMMENTS (George Beck, March 26, 2022), we extend Ma and Zhang (2026) by determining the zero and one indices of A309019 minus Stern's sequence A002487. Its zeros occur exactly at 0, 2^j and 3*2^j, and its ones exactly at 5*2^j and 7*2^j, with j>=0. We specify the shifts needed to turn these indices into positions in Beck's shifted lists, retain the complete rectangular-array proof, and complete the Ryde–Reverter (October 2020) factor-pair argument for A209724. The product recurrences specialize the binary-partition framework of Anders, Dennison, Reznick and Weber (2011). The four-column specialization includes Andrew's (2024) earlier tile argument.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 6,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 102611,
+      "sha256": "db104dae8b8f87f5dd91faf1169a188fe05733b0f53e6307351b66ac17256017",
+      "url": "/api/v1/collected-papers/hardin-barker-a209723-edge-differences/files/pdf?version=6"
+    },
+    "previous_version": "2",
+    "publication": "public",
+    "published_on": "2026-11-30T18:25:07.705798653Z",
+    "record": "hardin-barker-a209723-edge-differences",
+    "repository_name": "10.5281-zenodo.23903300",
+    "source": {
+      "bytes": 41094,
+      "sha256": "f14a6f8fa5eb647cf21685296d5b35866b279938444416d02f3621ad7db1648b",
+      "url": "/api/v1/collected-papers/hardin-barker-a209723-edge-differences/files/source?version=6"
+    },
+    "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": "2",
+        "published_on": "2026-11-30T18:25:07.705798653Z",
+        "revision": "6",
+        "version": 6,
+        "version_label": null
+      }
+    ],
+    "work": "hardin-barker-a209723-edge-differences"
+  }
+}
