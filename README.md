@@ -34,15 +34,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23903300/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/hardin-barker-a209723-edge-differences/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/hardin-barker-a209723-edge-differences/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/slides/) ([sources](books/hardin-barker-a209723-edge-differences/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/films/) ([sources](books/hardin-barker-a209723-edge-differences/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/hardin-barker-a209723-edge-differences/slides/) ([sources](books/hardin-barker-a209723-edge-differences/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/hardin-barker-a209723-edge-differences/films/) ([sources](books/hardin-barker-a209723-edge-differences/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23903300/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23903300-zeros-and-ones-of-a309019-a002487-proof-of-beck-s-conjectures/mathesis-materials.json).
 
 ## Book and formalization
 
